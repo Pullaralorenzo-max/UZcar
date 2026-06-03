@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UZCars | Vente et Réparation Automobile de Confiance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="image/logo.png" alt="Logo UZCars" class="logo-icon">
+                    <span>UZCARS</span>
+                </a>
+            </div>
+            <ul>
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Demander mon devis</a></li>
+            </ul>
+            <div class="social-links">
+                <ul>
+                    <li><a href="https://facebook.com/uzcars" target="_blank" rel="noopener noreferrer">
+                        <img src="icons/facebook.png" alt="Facebook">
+                    </a></li>
+
+                    <li><a href="https://twitter.com/uzcars" target="_blank" rel="noopener noreferrer"><img src="icons/twitter.png" alt="Twitter"></a></li>
+                    <li><a href="https://instagram.com/uzcars" target="_blank" rel="noopener noreferrer"><img src="icons/instagram.png" alt="Instagram"></a></li>
+                    <li><a href="tel: +33123456789"><img src="icons/telephone.png" alt="Téléphone"></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <h1><img src="image/certificate (1).png" alt="Logo UZCars">Expertise Automobile à Votre Service</h1>
+            <p class="subtitle">Vente de véhicules d'occasion et atelier de réparation toutes marques.</p>
+            <img src="image/garage.png"
+                    alt="Mécanicien travaillant sur une voiture dans notre atelier de réparation">
+        </section>
+
+        <!-- À propos -->
+        <section id="about">
+            <h2>Pourquoi choisir UZCARS ?</h2>
+            <p>Spécialistes de l'occasion et de la mécanique, nous garantissons des véhicules inspectés et un entretien rigoureux. Votre sécurité et votre satisfaction sont nos priorités.</p>
+            <img src="image/rep.png" alt="Véhicule de qualité dans notre showroom">
+        </section>
+        <!-- Occasion -->
+
+        <section id="occasion-section">
+    <h2>Vente de véhicules d'occasion</h2><br>
+    <p>Découvrez notre sélection de voitures soigneusement inspectées.</p>
+
+    <div class="car-card">
+    <img src="image/peugeot.jpg" alt="Peugeot 207">
+    <h3>Peugeot 207</h3>
+    <p>Essence - 2015 - 50 000 km <br>15 000 €</p>
+    
+    <button class="cta-button" onclick="ouvrirModale('Peugeot 207')">Réserver un essai</button>
+</div>
+
+    <div class="car-card">
+    <img src="image/renault.jpg" alt="Renault Clio">
+    <h3>Renault Clio</h3>
+    <p>Diesel - 2017 - 30 000 km <br>12 000 €</p>
+    
+    <button class="cta-button" onclick="ouvrirModale('Renault Clio')">Réserver un essai</button>
+    
+</div>
+
+    <div class="car-card">
+    <img src="image/citroen.jpg" alt="Citroën C3">
+    <h3>Citroën C3</h3>
+    <p>Essence - 2018 - 25 000 km <br>14 000 €</p>
+    
+    <button class="cta-button" onclick="ouvrirModale('Citroën C3')">Réserver un essai</button>
+</div>
+
+    <div class="car-card">
+    <img src="image/ford.jpg" alt="Ford Fiesta">
+    <h3>Ford Fiesta</h3>
+    <p>Diesel - 2016 - 40 000 km <br>13 000 €</p>
+    <button class="cta-button" onclick="ouvrirModale('Ford Fiesta')">Réserver un essai</button>
+    </div>
+    </div>
+<div id="modale" class="modale">
+    <div class="modale-content">
+        <span class="close" onclick="fermerModale()">&times;</span>
+        <h2>Réserver un essai pour <span id="car-name"></span></h2>
+        <form action="https://fromspree.io/formulaire-de-reservation" method="post">
+            <label for="name">Nom :</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+            
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+            <label for="phone">Téléphone :</label>
+            <input type="tel" id="phone" name="phone" placeholder="Votre numéro de téléphone" required>
+            <label for="date">Date souhaitée :</label>
+            <input type="date" id="date" name="date" required>
+            <label for="time">Heure souhaitée :</label>
+            <input type="time" id="time" name="time" required>
+            <button type="submit">Envoyer la demande</button>
+
+                    
+                   
+                
+            
+                </form>
+            </a>
+        
+        </div>
+    </div>
+</section>   
+        
+        
+        <!-- Services -->
+        <section class="section-service" id="services">
+            <h2>Nos tarifs & Services</h2>
+            <div class="service-card">
+                <img src="image/vidange.png" alt="Entretien de base">
+                <h3>Entretient de base</h3>
+                <div class="service-badge">Vidange et filtre</div>
+                <p>Remplacement de l'huile moteur et du filtre à huile pour assurer une performance optimale.</p>
+                <p class="price"><strong>79,99 €</strong></p>
+            </div>
+                
+            <div class="service-card">
+                <img src="image/frein.png" alt="Entretien complet">
+                <h3>Entretient complet</h3>
+                <div class="service-badge">Vidange, filtres, freins</div>
+                <p>Entretien complet incluant vidange, remplacement des filtres et vérification des freins pour une sécurité maximale.</p>
+                <p class="price"><strong>149,99 €</strong></p>
+            </div>
+
+            <div class="service-card">
+                <img src="image/diag Petite.png" alt="Diagnostic électronique">
+                <h3>Diagnostic électronique</h3>
+                <div class="service-badge">Analyse des codes d'erreur</div>
+                <p>Diagnostic complet du système électronique<br>
+                    identifier et résoudre les problèmes rapidement.</p>
+                <p class="price"><strong>49,99 €</strong></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section id="contact-section">
+    <h2>Nous rendre visite</h2>
+    <div class="contact-wrapper">
+        <div class="contact-info">
+            <p><strong>Adresse :</strong><br> Rue de la Station, 123<br> 7330 Saint-Ghislain, Belgique</p>
+            <p><strong>Téléphone :</strong><br> +32 65 00 00 00</p>
+        </div>
+        
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2541.0324461106106!2d3.8038532000000003!3d50.4404963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c259e40c22de41%3A0x4059826a3e3a6f52!2sUZ%20cars!5e0!3m2!1sfr!2sbe!4v1780513650585!5m2!1sfr!2sbe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></src=>"
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</section>
+</div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Demandez votre devis</h2>
+            <form action="https://formspree.io/f/mjgdbgzg" method="post">
+                <label for="name">Nom :</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom" required>  
+                <label for="firstname">Prénom :</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Votre prénom" required>
+                <label for="email">Votre email :</label>
+                <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                <label for="vehicule">Véhicule concerné :</label>
+                <input type="text" id="vehicule" name="vehicule" placeholder="Marque et modèle" required>
+                <label for="year">Année du véhicule :</label>
+                <input type="number" id="year" name="year" placeholder="Année de fabrication" required>
+                <label for="description">Description du problème :</label>
+                <textarea id="description" name="description" placeholder="Décrivez le problème rencontré" required></textarea>
+                <button type="submit">Envoyez</button>
+            </form>
+        </section>
+        
+            <p>&copy; 2026 UZCARS. Tous droits réservés.</p>
+            <p>Maquette realiser - Pullara Lorenzo</p>
+           
+        </div>
+    </footer>
+<a href="https://calendly.com/pullara-lorenzo/30min" class="calendly-float-btn" target="_blank" rel="noopener noreferrer" title="Prendre rendez-vous">
+    📅
+</a>
+<script>
+    function ouvrirModale(nomVoiture) {
+        document.getElementById("modale").style.display = "block";
+        document.getElementById("car-name").innerText = nomVoiture;
+    }
+
+    function fermerModale() {
+        document.getElementById("modale").style.display = "none";
+    }
+
+    // Fermeture en cliquant en dehors de la modale
+    window.onclick = function(event) {
+        if (event.target == document.getElementById("modale")) {
+            fermerModale();
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+/* 1. Reset et Base */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #333; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* 2. Header & Nav */
+header { background: #2c3e50; padding: 1rem 5%; }
+header nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.logo a { display: flex; align-items: center; text-decoration: none; color: burlywood; font-weight: bold; font-size: 1.5rem; }
+.logo-icon { height: 40px; margin-right: 10px; }
+
+header ul { list-style: none; display: flex; gap: 15px; }
+header a { color: #ecf0f1; text-decoration: none; font-size: 0.9rem; }
+.social-links ul { gap: 10px; }
+.social-links img { width: 30px; filter: invert(100%); }
+
+/* 3. Sections Générales */
+section { padding: 4rem 5%; }
+h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; color: #2c3e50; }
+
+#hero { background: rgb(239, 206, 162); text-align: center; }
+#hero h1 { display: flex; align-items: center; justify-content: center; gap: 10px; }
+#hero > img { border-radius: 30px; margin-top: 20px; }
+
+/* 4. Grille Occasions & Services (Responsive sans Media Queries) */
+#occasion-section, .section-service {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    background: #f3f4f8;
+}
+
+.car-card, .service-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    min-width: 100%;
+    height: 100%;
+}
+.car-car > img { object-fit: contain; width: 100%; display: flex; }
+.cta-button {
+    background: #e67e22; color: white; padding: 10px 20px; border: none;
+    border-radius: 25px; cursor: pointer; margin-top: 10px;
+}
+
+/* 5. Modale & Formulaires */
+.modale { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); z-index: 1000; }
+.modale-content { background: white; margin: 10% auto; padding: 2rem; width: 90%; max-width: 400px; border-radius: 10px; }
+form { display: flex; flex-direction: column; gap: 10px; }
+input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+
+/* 6. Bouton Calendly Flottant */
+.calendly-float-btn {
+    position: fixed; bottom: 20px; right: 20px; background: #2c3e50;
+    color: white; padding: 15px; border-radius: 50%; font-size: 24px;
+    text-decoration: none; box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.map-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* Ratio 16:9 */
+    height: 0;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* 7. Footer */
+#contact-section { background: #fff; }
+
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    
+}
+
+.contact-info { flex: 1; min-width: 300px; border: 2px solid orange; margin: 0 auto; }
+.map-container { flex: 1; min-width: 300px; border-radius: 15px; overflow: hidden; }
+
+#info {
+    display: flex;
+    width: 100%;
+    height: auto;
+    writing-mode: horizontal-tb;
+    direction: rtl;
+}
+/* Style pour la section formulaire */
+#contact {
+    background-color: #f9f9f9;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Espacement des champs */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Augmente l'espace entre les champs */
+}
+
+/* Style des labels */
+label {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: -5px; /* Rapproche le label de l'input */
+}
+
+/* Amélioration des inputs pour un aspect plus moderne */
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px; /* Bords légèrement arrondis */
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #e67e22; /* Couleur d'accentuation quand on clique */
+    outline: none;
+}
+
+/* Style du bouton */
+button {
+    background: #e67e22;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #d35400; /* Orange plus foncé au survol */
+}
+/* 8. Media Queries pour PC */
+@media (min-width: 1024px) {
+    header ul { gap: 30px; }
+    #hero { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; }
+}
